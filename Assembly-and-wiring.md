@@ -1,6 +1,6 @@
 ## Assemble the enclosure
 
-<img src="images/scale_internals.jpg" width="520" alt="Open scale enclosure showing the Feather, HX711, empty 18650 holder, tactile switches and detached OLED panel">
+<img src="images/scale_internals.png" width="520" alt="Open scale enclosure showing the Feather, HX711, empty 18650 holder, tactile switches and detached OLED panel">
 
 The Feather sits above the HX711 on the left, and the 18650 holder is on the right. The two tactile switches sit behind the OLED front panel, shown pulled away from the base. The twisted four-wire lead runs to the load cell on the weighing platform.
 
