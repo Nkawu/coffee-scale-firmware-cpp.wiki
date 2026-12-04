@@ -20,4 +20,4 @@ Use the Bluetooth scale to weigh your dose, set a target yield, and record the s
 3. Watch the yield on the OLED or use the app’s gray reference curve to track progress. Stop the extraction when you reach your target yield.
 4. Lift the cup to end recording automatically. If you leave the cup on the scale, tap **Stop Recording** in the app.
 
-Adapted from the [MicroPython README’s espresso workflow](https://github.com/Nkawu/coffee-scale-firmware#modified-espresso-workflow). See [Operate and calibrate](Operate-and-calibrate) for scale controls and the 100 g calibration procedure.
+Adapted from the [MicroPython README’s espresso workflow](https://github.com/Nkawu/coffee-scale-firmware/blob/77aa4745ae4424064c1deb1204870420c0748b0c/README.md#modified-espresso-workflow). See [Operate and calibrate](Operate-and-calibrate) for scale controls and the 100 g calibration procedure.
