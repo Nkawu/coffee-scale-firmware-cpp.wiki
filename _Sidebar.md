@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Bill of materials](Bill-of-materials)
+- [Printed parts](Printed-parts)
+- [Assembly and wiring](Assembly-and-wiring)
+- [Flash the firmware](Flash-the-firmware)
+- [Operate and calibrate](Operate-and-calibrate)
