@@ -1,4 +1,4 @@
-Build and use the Bluetooth espresso scale designed to fit the Breville Dual Boiler. This guide covers Nkawu’s EzSBC ESP32 Feather build with a 128 × 64 OLED, a single 18650 cell and C++ firmware.
+Build and use the Bluetooth espresso scale. This guide covers Nkawu’s EzSBC ESP32 Feather build with a 128 × 64 OLED, a single 18650 cell and C++ firmware.
 
 1. [Bill of materials](Bill-of-materials) lists the electronics, battery and fasteners.
 2. [Printed parts](Printed-parts) lists the case, platform and controls to print.
