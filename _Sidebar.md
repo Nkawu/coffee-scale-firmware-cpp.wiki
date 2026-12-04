@@ -4,3 +4,4 @@
 - [Assembly and wiring](Assembly-and-wiring)
 - [Flash the firmware](Flash-the-firmware)
 - [Operate and calibrate](Operate-and-calibrate)
+- [Espresso workflow](Espresso-workflow)

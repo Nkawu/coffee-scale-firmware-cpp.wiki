@@ -16,8 +16,9 @@
 1. Wake the scale and wait for a weight reading.
 2. Open the hosted app in a browser with Web Bluetooth. Bluefy is the tested option on iPhone and iPad. [Hosted coffee scale app](https://coffee.beeb.li/)
 3. Use the app’s Bluetooth connection control and select **mpy-coffee**. The app and OLED should show the same weight. The Bluetooth rune appears while the scale is advertising or connected.
-4. To follow an extraction in the app, tare with the empty cup on the platform. Set your dose and target ratio in the app, then start recording at zero. The app starts timing as espresso enters the cup. [Original app workflow](https://github.com/beeb/coffee-scale-app#workflow)
-5. Reconnect from the app after waking the scale or leaving calibration if the browser has dropped its connection.
+4. Reconnect from the app after waking the scale or leaving calibration if the browser has dropped its connection.
+
+To weigh your dose, set a target yield and record the shot, follow the [espresso workflow](Espresso-workflow).
 
 ## On-screen calibration
 
